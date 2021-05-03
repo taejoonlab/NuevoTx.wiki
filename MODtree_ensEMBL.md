@@ -1,0 +1,21 @@
+# MODtree based on ensembl-compara (version 100)
+
+## Procedures
+
+## Statistics for species
+<pre>  24977 DANRE
+  23468 ORYLA
+  22446 MOUSE
+  21966 RAT
+  20209 HUMAN
+  19588 XENTR
+  19395 LATCH
+  19310 TETNI
+  18394 CALMI
+  18240 ANOCA
+  16770 CHICK
+  13536 CAEEL
+  12034 CIOIN
+  10095 DROME
+   9971 PETMA
+   3754 YEAST</pre>
